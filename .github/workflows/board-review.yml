@@ -1,0 +1,13 @@
+name: Board review
+on: pull_request
+permissions:
+  contents: write        # stores the pictures on a branch of their own
+  pull-requests: write   # writes the comment
+concurrency:            # one run per pull request, so an old report never replaces a new one
+  group: board-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  review:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: HenryCooper86/Schematica@main
