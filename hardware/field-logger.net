@@ -2593,7 +2593,7 @@
 		)
 		(comp
 			(ref "U8")
-			(value "SN65HVD230")
+			(value "TJA1051T")
 			(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm")
 			(datasheet "http://www.ti.com/lit/ds/symlink/sn65hvd230.pdf")
 			(description "CAN Bus Transceivers, 3.3V, 1Mbps, Low-Power capabilities, SOIC-8")
