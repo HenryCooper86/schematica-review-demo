@@ -1,6 +1,6 @@
 {
   "schema": 4,
-  "title": "Study board: serial telemetry chain (repaired reference)",
+  "title": "Study board: serial telemetry chain (seeded)",
   "nodes": [
     {
       "id": "n1",
@@ -167,7 +167,7 @@
           "direction": "bidirectional",
           "voltageMinV": 3,
           "voltageMaxV": 3.6,
-          "rateBps": 115200,
+          "rateBps": 9600,
           "protocols": [
             "UART"
           ],
@@ -226,8 +226,8 @@
       "interfacePorts": {
         "left": {
           "direction": "bidirectional",
-          "voltageMinV": 3,
-          "voltageMaxV": 3.6,
+          "voltageMinV": 1.7,
+          "voltageMaxV": 1.9,
           "rateBps": 115200,
           "protocols": [
             "UART"
@@ -291,7 +291,7 @@
           "voltageMaxV": 3.6,
           "rateBps": 115200,
           "protocols": [
-            "UART"
+            "UART v2 framed"
           ],
           "source": "Illustrative terminal manual TERM-REF-4: accepts the vendor framed UART v2 variant only (teaching assumption)."
         },
@@ -487,13 +487,12 @@
         "text": "All serial links operate within the 3.0–3.6 V logic domain.",
         "rationale": "Single supply domain, no level shifters.",
         "owner": "Power lead",
-        "evidence": "supply-domain-review-2026-10-02.md (illustrative)",
+        "evidence": "",
         "status": "verified",
         "targets": [
           "w3",
           "w4"
-        ],
-        "method": "Design review (illustrative)"
+        ]
       },
       {
         "id": "REQ-3",
